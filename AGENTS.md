@@ -20,3 +20,5 @@ Each skill in `skills/` follows the Agent Skills format:
 | `tvos` | Apple TV | Apple HIG |
 | `android` | Android | Material Design 3 |
 | `web` | Web | WCAG 2.2 + MDN |
+
+In a configured Beads Rust workspace, use `br where` to locate the local task tracker. Use `br ready` to list unblocked tasks.
