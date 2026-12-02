@@ -1,5 +1,7 @@
 # Platform Design Skills
 
+[![Listed on SS33](https://ss33.ai/api/v1/ss33/badge/ehmo.svg)](https://ss33.ai/skills/by/ehmo)
+
 Platform design skill pack: 450+ rules for Apple HIG, Material Design 3, and WCAG 2.2 across iOS, iPadOS, macOS, watchOS, visionOS, tvOS, Android, and Web.
 
 Built by scraping the [Apple Human Interface Guidelines](https://developer.apple.com/design/human-interface-guidelines) (a compiled [PDF version](Apple_HIG.pdf) is included in this repo) and distilling it — along with Material Design 3 and WCAG 2.2 — into succinct but exhaustive skill files. Use them to evaluate, improve, or create your designs.
